@@ -1,10 +1,10 @@
 {
-    "version": "1.0.81",
+    "version": "1.0.82",
     "description": "Phone remote for Claude Code, Codex and other coding agents on your computer",
     "homepage": "https://tars.betac.cn/en/",
     "license": "AGPL-3.0-only",
-    "url": "https://github.com/hon6/kiteline/releases/download/v3.49.78/Kiteline-Windows-1.0.81.zip",
-    "hash": "8209dfbaf5e50be0718e98fe38a1460835d151e203ffdd0e95862a19cd0a6fa6",
+    "url": "https://github.com/hon6/kiteline/releases/download/v3.49.79/Kiteline-Windows-1.0.82.zip",
+    "hash": "9001390b39929076c6026600ab66a6d37f3f05e45075288cd3260b1e4148573e",
     "extract_dir": "Kiteline",
     "shortcuts": [
         [
